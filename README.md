@@ -8,8 +8,8 @@
 <br><br>
 
 ## 사용기술 사이트
-1. [VS Code](https://code.visualstudio.com/)<br>![VS Code](images/다운로드.jpg)
-2. [GitHub](https://github.com/)<br>![GitHub](https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEwMjVfNyAg%2FMDAxNzI5ODQ3OTU2NjQy.DEofWKychjJu5CNO48UeDRAOWfEsSGg4OY5WjPONDIwg.35EzXoKuG37RqIwUjuPcX3zHREvQjzQVp2RuxrV0ae8g.JPEG%2F%25B1%25EA%25C7%25E3%25BA%25EA_%25B0%25A1%25C0%25D4_%25B9%25D7_%25BB%25E7%25BF%25EB%25B9%25FD_%25B0%25A1%25C0%25CC%25B5%25E5_%2528%25C4%25DA%25B5%25F9_%25C0%25D4%25B9%25AE%25C0%25DA_%25C7%25CA%25B5%25B6%25292.JPG&type=l340_165)
+ 1. [VS Code](https://code.visualstudio.com/)<br><!--![VS Code](images/다운로드.jpg) -->
+2. [GitHub](https://github.com/)<br><!--![GitHub](https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEwMjVfNyAg%2FMDAxNzI5ODQ3OTU2NjQy.DEofWKychjJu5CNO48UeDRAOWfEsSGg4OY5WjPONDIwg.35EzXoKuG37RqIwUjuPcX3zHREvQjzQVp2RuxrV0ae8g.JPEG%2F%25B1%25EA%25C7%25E3%25BA%25EA_%25B0%25A1%25C0%25D4_%25B9%25D7_%25BB%25E7%25BF%25EB%25B9%25FD_%25B0%25A1%25C0%25CC%25B5%25E5_%2528%25C4%25DA%25B5%25F9_%25C0%25D4%25B9%25AE%25C0%25DA_%25C7%25CA%25B5%25B6%25292.JPG&type=l340_165)-->
 <br>
 <br>
 <br>
