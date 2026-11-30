@@ -1,10 +1,10 @@
 # 나의 첫 AI 프로젝트
 ---
 ## 사용 기술
-- [x]GitHub
-- [x]VS Code
-- [x]Markdown
-- [ ]GPT
+- [x] GitHub
+- [x] VS Code
+- [x] Markdown
+- [ ] GPT
 <br><br>
 
 ## 사용기술 사이트
